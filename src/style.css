@@ -71,6 +71,9 @@ header {
     background-color: rgba(0, 0, 0, 0.55);
     padding: 10px;
     border-radius: 10px;
+    max-width: 800px;
+    margin: 0 auto;
+    margin-bottom: 20px;
 }
 
 .section-text {
@@ -93,16 +96,17 @@ footer {
     padding: 20px;
     border-radius: 20px;
     gap: 20px;
+    flex-wrap: wrap; /* для мобільних */
 }
 
-/* Ліва частина футера */
 .footer-left {
     display: flex;
     flex-direction: column;
     gap: 15px;
 }
 
-.footer-contacts {
+.footer-contacts,
+.footer-socials {
     margin: 0 auto;
     background-color: white;
     color: black;
@@ -114,19 +118,14 @@ footer {
 }
 
 .footer-socials {
-    margin: 0 auto;
-    background-color: white;
-    color: black;
-    padding: 10px 10px;
-    border-radius: 10px;
-    font-size: 16px;
-    width: fit-content;
+    text-align: center;
 }
 
-/* Кнопки соцмереж */
 .footer-icons {
     display: flex;
     gap: 10px;
+    justify-content: center;
+    flex-wrap: wrap;
 }
 
 .footer-icons img {
@@ -143,7 +142,6 @@ footer {
     transform: scale(1.1);
 }
 
-/* Права частина футера */
 .footer-right {
     background-color: #dcdcdc;
     flex: 1;
@@ -188,22 +186,8 @@ footer {
         align-items: center;
     }
 
-    .footer-left, .footer-right {
-        width: 100%;
-        text-align: center;
-    }
-
-    .footer-contacts, .footer-socials {
-        font-size: 14px;
-    }
-
-    .footer-icons img {
-        margin: 0 auto;
-        width: 40px;
-        height: 40px;
-    }
-
     .footer-right {
+        width: 100%;
         height: 250px;
     }
 }
