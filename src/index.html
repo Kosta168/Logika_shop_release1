@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
 
 <head>
     <meta charset="UTF-8">
@@ -14,38 +14,31 @@
         <!-- Шапка -->
         <header>
             <img src="img/logo.png" alt="logo" id="pohot">
-            <a class="btn" href="#">Про нас</a>
-            <a class="btn" href="/src/goods.html">Товари</a>
-            <a class="btn" href="#">Підтримка</a>
+            <a class="btn trans" data-uk="Про нас" data-en="About us" href="#">Про нас</a>
+            <a class="btn trans" data-uk="Товари" data-en="Products" href="/src/goods.html">Товари</a>
+            <a class="btn trans" data-uk="Підтримка" data-en="Support" href="#">Підтримка</a>
+            <button id="lang-toggle" class="btn">EN</button>
         </header>
-
+        
         <!-- Основний блок з фоном -->
         <div class="aaa">
-            <p class="section-title">Logika Shop</p>
-            <p class="section-text">
-                Logika Shop — ваш надійний партнер у світі сучасної техніки. Ми спеціалізуємося на продажу якісних
-                гаджетів та аксесуарів від провідних брендів.
-                У нашому асортименті ви знайдете все, що потрібно для комфортної роботи, навчання чи відпочинку:
-                комп’ютери, ноутбуки, смартфони, навушники, клавіатури, мишки,
-                зарядні пристрої та іншу сучасну техніку.
-                Ми дбаємо про те, щоб кожен наш клієнт отримував лише оригінальні продукти з офіційною гарантією та
-                сервісною підтримкою.
-                Наша команда постійно оновлює асортимент і слідкує за новинками, аби ви завжди мали доступ до
-                найактуальніших і найтехнологічніших рішень.
-                У Lolika Shop ви отримаєте не просто товар, а якісний сервіс, індивідуальний підхід та швидку доставку
-                по всій Україні.
+            <p class="section-title trans" data-uk="Logika Shop" data-en="Logika Shop">Logika Shop</p>
+            <p class="section-text trans" 
+               data-uk="Logika Shop — ваш надійний у партнер  світі сучасної техніки. Ми спеціалізуємося на продажу якісних гаджетів та аксесуарів від провідних брендів. У нашому асортименті ви знайдете все, що потрібно для комфортної роботи, навчання чи відпочинку: комп’ютери, ноутбуки, смартфони, навушники, клавіатури, мишки, зарядні пристрої та іншу сучасну техніку. Ми дбаємо про те, щоб кожен наш клієнт отримував лише оригінальні продукти з офіційною гарантією та сервісною підтримкою. Наша команда постійно оновлює асортимент і слідкує за новинками, аби ви завжди мали доступ до найактуальніших і найтехнологічніших рішень. У Logika Shop ви отримаєте не просто товар, а якісний сервіс, індивідуальний підхід та швидку доставку по всій Україні."
+               data-en="Logika Shop is your reliable partner in the world of modern technology. We specialize in selling high-quality gadgets and accessories from leading brands. In our assortment, you will find everything you need for comfortable work, study, or leisure: computers, laptops, smartphones, headphones, keyboards, mice, chargers, and other modern devices. We ensure that every customer receives only original products with official warranty and service support. Our team constantly updates the assortment and follows the latest trends so that you always have access to the most relevant and innovative solutions. At Logika Shop, you get not just a product, but quality service, an individual approach, and fast delivery across Ukraine.">
+               Logika Shop — ваш надійний у партнер  світі сучасної техніки. Ми спеціалізуємося на продажу якісних гаджетів та аксесуарів від провідних брендів. У нашому асортименті ви знайдете все, що потрібно для комфортної роботи, навчання чи відпочинку: комп’ютери, ноутбуки, смартфони, навушники, клавіатури, мишки, зарядні пристрої та іншу сучасну техніку. Ми дбаємо про те, щоб кожен наш клієнт отримував лише оригінальні продукти з офіційною гарантією та сервісною підтримкою. Наша команда постійно оновлює асортимент і слідкує за новинками, аби ви завжди мали доступ до найактуальніших і найтехнологічніших рішень. У Logika Shop ви отримаєте не просто товар, а якісний сервіс, індивідуальний підхід та швидку доставку по всій Україні.
             </p>
         </div>
 
         <!-- Футер -->
         <footer>
             <div class="footer-left">
-                <div class="footer-contacts">
-                    Номер підтримки:<br>
-                    +380 304 14 80<br>
-                    +380 452 50 88
+                <div class="footer-contacts trans" 
+                     data-uk="Номер підтримки:<br>+380 304 14 80<br>+380 452 50 88"
+                     data-en="Support number:<br>+380 304 14 80<br>+380 452 50 88">
+                     Номер підтримки:<br>+380 304 14 80<br>+380 452 50 88
                 </div>
-                <div class="footer-socials">Наші соцмережі</div>
+                <div class="footer-socials trans" data-uk="Наші соцмережі" data-en="Our social media">Наші соцмережі</div>
                 <div class="footer-icons">
                     <img src="img/img1.png" alt="">
                     <img src="img/img2.png" alt="">
@@ -60,6 +53,19 @@
             </div>
         </footer>
     </div>
-</body>
 
+    <script>
+        const toggleBtn = document.getElementById("lang-toggle");
+        let currentLang = "uk";
+
+        toggleBtn.addEventListener("click", () => {
+            currentLang = currentLang === "uk" ? "en" : "uk";
+            toggleBtn.textContent = currentLang === "uk" ? "EN" : "UA";
+
+            document.querySelectorAll(".trans").forEach(el => {
+                el.innerHTML = el.dataset[currentLang];
+            });
+        });
+    </script>
+</body>
 </html>

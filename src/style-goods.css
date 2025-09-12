@@ -45,12 +45,32 @@ header {
     transition: 0.3s ease;
 }
 
+.cart{
+    padding: 10px 20px;
+    background-color: #fff;
+    color: #000;
+    border-radius: 15px;
+    font-size: 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
 .btn:hover {
     background-color: #ddd;
 }
 
 /* Секції товарів */
 .phones {
+    background-color: #3b3b3b;
+    padding: 20px 0;
+    text-align: center;
+    border-radius: 20px;
+    margin-bottom: 20px;
+}
+
+
+.phones-title{
     background-color: #3b3b3b;
     padding: 20px 0;
     text-align: center;
@@ -75,13 +95,14 @@ header {
 }
 
 .phone-card {
-    background-color: #bfbfbf;
+    background-color: #bfbfbfe3;
     border-radius: 15px;
     padding: 15px;
     width: 180px;
     display: flex;
     flex-direction: column;
     align-items: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* плавність */
 }
 
 .phone-card img {
@@ -89,7 +110,18 @@ header {
     height: 180px;
     object-fit: cover;
     border-radius: 10px;
+    transition: transform 0.3s ease; /* плавність картинки */
 }
+
+.phone-card:hover {
+    transform: scale(1.07); /* збільшення всієї картки */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.25);
+}
+
+.phone-card:hover img {
+    transform: scale(1.05); /* легке збільшення зображення */
+}
+
 
 .phone-name {
     font-size: 16px;

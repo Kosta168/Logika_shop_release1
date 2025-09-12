@@ -1,10 +1,10 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="uk">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style1.css">
+    <link rel="stylesheet" href="style-goods.css">
     <title>Logika Shop</title>
     <link rel="icon" type="img/png" href="img/logo.png">
 </head>
@@ -14,22 +14,29 @@
         <!-- Шапка -->
         <header>
             <img src="img/logo.png" alt="logo" id="pohot">
-            <a class="btn" href="#">Про нас</a>
-            <a class="btn" href="/src/index.html">Головна</a>
-            <a class="btn" href="#">Підтримка</a>
-        </header>
+            <a class="btn trans" data-uk="Про нас" data-en="About us" href="#">Про нас</a>
+            <a class="btn trans" data-uk="Головна" data-en="Home" href="/src/index.html">Головна</a>
+            <a class="btn trans" data-uk="Підтримка" data-en="Support" href="#">Підтримка</a>
+            
+            <!-- Кошик -->
+            <div class="cart trans" data-uk=" 🛒 Кошик: <span id='cart-count'>0</span>" data-en=" 🛒 Cart: <span id='cart-count'>0</span>">
+                <a href="/src/cart.html"> 🛒 Кошик: <span id="cart-count">0</span> </a>
+            </div>
 
+            <!-- Кнопка перемикання -->
+            <button id="lang-toggle" class="btn">EN</button>
+        </header>
 
         <!-- Телефони -->
         <section class="phones">
-            <h2 class="phones-title">Телефони</h2>
+            <h2 class="phones-title trans" data-uk="Телефони" data-en="Phones">Телефони</h2>
             <div class="phones-container">
                 <div class="phone-card">
                     <img src="img/iPhone 16 Pro Max" alt="iPhone 16 Pro Max">
                     <p class="phone-name">iPhone 16 Pro Max</p>
                     <div class="price-buy">
                         <span class="phone-price">76 000 грн</span>
-                        <button class="buy-btn">Купити</button>
+                        <button class="buy-btn trans" data-uk="Купити" data-en="Buy">Купити</button>
                     </div>
                 </div>
                 <div class="phone-card">
@@ -37,7 +44,7 @@
                     <p class="phone-name">iPhone 15 Pro</p>
                     <div class="price-buy">
                         <span class="phone-price">42 200 грн</span>
-                        <button class="buy-btn">Купити</button>
+                        <button class="buy-btn trans" data-uk="Купити" data-en="Buy">Купити</button>
                     </div>
                 </div>
                 <div class="phone-card">
@@ -45,7 +52,7 @@
                     <p class="phone-name">iPhone 13</p>
                     <div class="price-buy">
                         <span class="phone-price">25 000 грн</span>
-                        <button class="buy-btn">Купити</button>
+                        <button class="buy-btn trans" data-uk="Купити" data-en="Buy">Купити</button>
                     </div>
                 </div>
             </div>
@@ -53,14 +60,14 @@
 
         <!-- Ноутбуки -->
         <section class="phones">
-            <h2 class="phones-title">Ноутбуки</h2>
+            <h2 class="phones-title trans" data-uk="Ноутбуки" data-en="Laptops">Ноутбуки</h2>
             <div class="phones-container">
                 <div class="phone-card">
                     <img src="img/MacBook Air 13″.webp" alt="MacBook Air 13">
                     <p class="phone-name">MacBook Air 13</p>
                     <div class="price-buy">
                         <span class="phone-price">55 000 грн</span>
-                        <button class="buy-btn">Купити</button>
+                        <button class="buy-btn trans" data-uk="Купити" data-en="Buy">Купити</button>
                     </div>
                 </div>
                 <div class="phone-card">
@@ -68,7 +75,7 @@
                     <p class="phone-name">MacBook Air 15</p>
                     <div class="price-buy">
                         <span class="phone-price">78 500 грн</span>
-                        <button class="buy-btn">Купити</button>
+                        <button class="buy-btn trans" data-uk="Купити" data-en="Buy">Купити</button>
                     </div>
                 </div>
                 <div class="phone-card">
@@ -76,7 +83,7 @@
                     <p class="phone-name">MacBook Pro 14.2</p>
                     <div class="price-buy">
                         <span class="phone-price">109 000 грн</span>
-                        <button class="buy-btn">Купити</button>
+                        <button class="buy-btn trans" data-uk="Купити" data-en="Buy">Купити</button>
                     </div>
                 </div>
             </div>
@@ -84,14 +91,14 @@
 
         <!-- Навушники -->
         <section class="phones">
-            <h2 class="phones-title">Навушники</h2>
+            <h2 class="phones-title trans" data-uk="Навушники" data-en="Headphones">Навушники</h2>
             <div class="phones-container">
                 <div class="phone-card">
                     <img src="img/AirPods Pro 2.webp" alt="AirPods Pro 2">
                     <p class="phone-name">AirPods Pro 2</p>
                     <div class="price-buy">
                         <span class="phone-price">12 599 грн</span>
-                        <button class="buy-btn">Купити</button>
+                        <button class="buy-btn trans" data-uk="Купити" data-en="Buy">Купити</button>
                     </div>
                 </div>
                 <div class="phone-card">
@@ -99,7 +106,7 @@
                     <p class="phone-name">AirPods 4</p>
                     <div class="price-buy">
                         <span class="phone-price">7 399 грн</span>
-                        <button class="buy-btn">Купити</button>
+                        <button class="buy-btn trans" data-uk="Купити" data-en="Buy">Купити</button>
                     </div>
                 </div>
                 <div class="phone-card">
@@ -107,22 +114,21 @@
                     <p class="phone-name">AirPods Max</p>
                     <div class="price-buy">
                         <span class="phone-price">27 499 грн</span>
-                        <button class="buy-btn">Купити</button>
+                        <button class="buy-btn trans" data-uk="Купити" data-en="Buy">Купити</button>
                     </div>
                 </div>
             </div>
         </section>
 
-
         <!-- Футер -->
         <footer>
             <div class="footer-left">
-                <div class="footer-contacts">
-                    Номер підтримки:<br>
-                    +380 304 14 80<br>
-                    +380 452 50 88
+                <div class="footer-contacts trans" 
+                     data-uk="Номер підтримки:<br>+380 304 14 80<br>+380 452 50 88"
+                     data-en="Support number:<br>+380 304 14 80<br>+380 452 50 88">
+                     Номер підтримки:<br>+380 304 14 80<br>+380 452 50 88
                 </div>
-                <div class="footer-socials">Наші соцмережі</div>
+                <div class="footer-socials trans" data-uk="Наші соцмережі" data-en="Our social media">Наші соцмережі</div>
                 <div class="footer-icons">
                     <img src="img/img1.png" alt="">
                     <img src="img/img2.png" alt="">
@@ -137,6 +143,20 @@
             </div>
         </footer>
     </div>
-</body>
 
+    <script>
+        const toggleBtn = document.getElementById("lang-toggle");
+        let currentLang = "uk";
+
+        toggleBtn.addEventListener("click", () => {
+            currentLang = currentLang === "uk" ? "en" : "uk";
+            toggleBtn.textContent = currentLang === "uk" ? "EN" : "UA";
+
+            document.querySelectorAll(".trans").forEach(el => {
+                el.innerHTML = el.dataset[currentLang];
+            });
+        });
+    </script>
+    <script src="script.js"></script>
+</body>
 </html>
